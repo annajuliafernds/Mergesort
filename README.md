@@ -24,8 +24,6 @@ Projeto_MergeSort/
 ├── README.md
 ├── src/
 │   └── Main.java
-└── docs/
-    └── fala_apresentacao.md
 ```
 
 ## Como compilar e executar
