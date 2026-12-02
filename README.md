@@ -71,6 +71,5 @@ DevTeam 92
 - **Espaço auxiliar:** `O(n)` para o vetor temporário usado na intercalação.
 
 ## Artefatos do seminário
-- **Apresentação:** `Seminario_MergeSort_Apresentacao.pptx` (entregue separadamente).
+- **Apresentação:** https://www.canva.com/design/DAHcnH6lwHw/Bpqn4GWcWNZP8oxzYuF-Yg/edit
 - **Código executável:** `src/Main.java`.
-- **Roteiro de fala:** `docs/fala_apresentacao.md`.
